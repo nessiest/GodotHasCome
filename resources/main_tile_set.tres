@@ -1,0 +1,34 @@
+[gd_resource type="TileSet" format=3 uid="uid://bstacyjcdfq1a"]
+
+[ext_resource type="Texture2D" uid="uid://2urf67rlcqfl" path="res://textures/tile_set.png" id="1_yjl1o"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_52jj3"]
+texture = ExtResource("1_yjl1o")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+0:5/animation_columns = 2
+0:5/animation_mode = 1
+0:5/animation_frame_0/duration = 1.0
+0:5/animation_frame_1/duration = 1.0
+0:5/0 = 0
+0:6/animation_columns = 2
+0:6/animation_mode = 1
+0:6/animation_frame_0/duration = 1.0
+0:6/animation_frame_1/duration = 1.0
+0:6/0 = 0
+2:4/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_52jj3")
